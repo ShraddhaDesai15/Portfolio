@@ -1,0 +1,153 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+.Connect
+{
+    padding-top: 2rem;
+}
+.container2 {
+    max-width: 400px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+input {
+    width: 100%; /* Ensure full width */
+    padding: 8px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.h2
+{
+    color: #333;
+}
+button {
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.add-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Scrollable feedback list */
+.feedback-list {
+    max-height: 200px; /* Ensures scrolling if many items */
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Keep delete button at end */
+.card {
+    display: flex;
+    justify-content: space-between;  /* Ensures spacing between text & button */
+    align-items: center;
+    background: #f9f9f9;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    white-space: nowrap; /* Prevents text wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 100%; /* Ensures full width */
+}
+
+/* This ensures the text takes full space & pushes button to right */
+.task-text {
+    flex-grow: 1; /* Fills remaining space */
+    font-size: 16px;
+    color: #333;
+    padding-right: 20px; /* Adds space between text & button */
+}
+
+/* Delete button style */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    flex-shrink: 0; /* Prevents shrinking */
+}
+
+
+/* Contact Section: Ensuring Left & Right are side by side */
+.Contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap; /* Prevents stacking */
+    padding: 2rem;
+    max-width: 90vw;
+    margin: auto;
+}
+
+/* Ensuring responsiveness */
+.left5, .right5 {
+    flex: 1;
+    min-width: 300px; /* Prevents shrinking too much */
+    padding: 2rem;
+    padding-top: 10rem;
+}
+
+/* Make sure the feedback section takes proper space */
+.right5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Ensures LinkedIn & GitHub icons are side by side */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Adds space between icons */
+    margin-top: 20px;
+}
+
+.icon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 20rem;
+    width: 30rem;
+    
+}
+
+.mypic2 {
+    width: 15rem;  /* Adjust size */
+    height: 15rem;
+    margin-bottom: 5px;
+    transition: transform 0.3s ease;
+}
+
+
+.button {
+    background-color: #0077b5; /* LinkedIn Blue */
+    color: white;
+    padding: 8px 12px;
+   
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #005582;
+}

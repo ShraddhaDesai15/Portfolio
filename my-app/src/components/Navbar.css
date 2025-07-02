@@ -1,0 +1,93 @@
+.Navbar{
+height:5rem;
+width: 100vw;
+background: #1279e7dd;
+display: flex;
+align-items: center;
+justify-content: space-around;
+position: fixed;
+}
+.dark-navbar {
+    display: flex;
+    align-items: center;
+    height:5rem;
+width: 100vw;
+    justify-content: space-around;
+    position: fixed;
+    background: rgba(34, 34, 34, 0.85);
+    color: white;
+
+}
+
+.theme-toggle {
+    margin: 5px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 200px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #007bff, #00d4ff);
+    color: white;
+    font-size: 22px;
+    transition: 0.3s;
+    outline: none;
+}
+
+.theme-toggle:hover {
+    background: linear-gradient(135deg, #0056b3, #0099ff);
+    transform: scale(1.05);
+}
+
+.theme-toggle:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.logo h1
+{
+    font-size: 3rem;
+    color: rgb(28, 65, 122);
+
+}
+.logo h1 span{
+color: rgb(160, 185, 222);
+}
+
+.listItems
+{
+display: flex;
+
+}
+.list{
+    text-decoration: none;
+   margin-left: 3rem;
+   font-size: larger;
+  
+}
+
+
+.list:hover{
+
+    color: rgb(194, 215, 226); /* Change text color to cyan */
+    border-bottom:2px solid rgb(0,255,255);
+   
+}
+.button
+{
+    margin-left:1rem;
+    height: 30rev;
+    font-size: 1.2rem;
+    width:10vw;
+    background-color: rgba(18, 8, 222, 0.866);
+    color: rgb(238, 238, 238);
+    border-radius: 10px;
+    font-weight: 700;
+
+}
+.button:hover{
+    background-color: rgba(136, 174, 227, 0.866);  
+}
+.ButtonNav
+{ margin-left:2rem;
+    height: 20rev;
+
+}
