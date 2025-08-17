@@ -1,76 +1,101 @@
-.Home
-{
-    color: black;
-    background-color: rgba(165, 214, 238, 0.751);
-    height:100vh;
-    width: 100vw ;
-    display: flex;
-}
-.page-container {
-    height: 100vh;
-    width: 100vw;
-    display: flex;
-    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
-}
+/* Home.css - Beautiful, responsive hero section */
 
-/* Light mode */
-.page-container {
-    background-color: rgba(165, 214, 238, 0.751);
-    color: black;
-}
-
-/* Dark mode */
-.page-container.dark {
-    background-color: #121212;
-    color: white;
-}
-
-.left
-{
-    
-    height: 40rem;
-    width: 50vw;
-    padding-top: 15rem;
-    padding-left: 10rem;
-  
-}
-
-.right
-{
-    padding-left: 7rem;
-}
-.h1
-{
-    font-size: 2rem;
-}
-.h1 span{
-    color: rgb(28, 65, 122);
-}
-.stack
-{
-    font-size: 1.5rem;
-}
-.para
-{
-    padding-top: 5rem;
-
-}
-.container5 {
-    display: flex;
-    justify-content: center; /* Centers horizontally */
-    align-items: center; /* Centers vertically */
-    height: 100vh; /* Ensures full height */
-    padding-left: 8rem;
-    padding-right: 8rem;
+.Home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #e0f7fa, #f8faff);
+  text-align: center;
+  box-sizing: border-box;
 }
 
 .mypic {
-    height: 20rem; /* Increased size */
-    width: 20rem;  /* Width equal to height for a perfect circle */
-    border-radius: 50%; /* Makes it a perfect circle */
-    border: 5px solid #1279e7dd; /* Solid border */
-    object-fit: cover; /* Fills the circular area while maintaining aspect ratio */
-    object-position: top; /* Ensures the top part is not cropped */
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 4px solid #007acc;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  margin-bottom: 1.5rem;
 }
 
+.mypic:hover {
+  transform: scale(1.05);
+}
 
+.intro-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #0d47a1;
+  margin-bottom: 1rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stack-title {
+  font-size: 1.5rem;
+  color: #1565c0;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.home-para {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 800px;
+  color: #333;
+  margin-bottom: 2rem;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.resume-button {
+  padding: 12px 28px;
+  font-size: 1rem;
+  background: #007acc;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0, 122, 204, 0.3);
+}
+
+.resume-button:hover {
+  background: #005fa3;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .intro-heading {
+    font-size: 1.8rem;
+    height: auto;
+  }
+
+  .home-para {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .mypic {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+.icon {
+  font-size: 1.3rem;
+}
